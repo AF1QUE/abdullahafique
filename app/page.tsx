@@ -16,8 +16,9 @@ export default function Page() {
         {site.name}
       </h1>
       <p className="mb-8">
-        Hi, I’m Afique, a 27-year-old founder living in Dhaka. Here, I write
-        about what I’m building and what I learn along the way.
+        Hi, I’m Afique, a 27-year-old founder living in Dhaka. This side of me
+        writes about ideas, values, and clear thinking. That last one is a work
+        in progress.
       </p>
       <BlogPosts limit={3} label="Recent posts" />
     </section>
