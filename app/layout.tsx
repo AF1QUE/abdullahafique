@@ -33,7 +33,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body className="mx-4 mt-8 flex max-w-xl flex-col px-2 antialiased md:px-0 lg:mx-auto">
         <Navbar />
         <main className="min-w-0">{children}</main>
-        <Footer />
+        <Footer facebookUrl={site.facebookUrl} />
       </body>
     </html>
   )
